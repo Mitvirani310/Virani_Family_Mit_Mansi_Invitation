@@ -1,0 +1,90 @@
+{
+  "box": [
+    137,
+    292,
+    271,
+    309.5
+  ],
+  "color": "#C00000",
+  "defaults": {
+    "font": "noto",
+    "align": "center",
+    "font_size": 8.0,
+    "dx": 0.0,
+    "dy": -1.5,
+    "bold": true,
+    "compressed": false
+  },
+  "queue_gap_s": 5,
+  "sheet": "C:/Users/mit.virani/Desktop/Mit-Project/Demo/Wedding_invite/out/Mit_Mansi_Guest_List.xlsx",
+  "caption": "🙏 સ્નેહી સ્વજન શ્રી, {name} 🙏\n\n॥ શુભ લગ્ન પ્રસંગે ભાવભર્યું આમંત્રણ ॥\n\nઅમારા પરિવારના લાડકવાયા દીકરા\n*ચિ. મિત* ના *ચિ. માનસી* સાથેના શુભ લગ્ન પ્રસંગે આપને સહર્ષ આમંત્રણ પાઠવીએ છીએ.\n\nઆ શુભ અવસરે આપ પરિવાર સાથે પધારી નવદંપતીને આશીર્વાદ આપશો અને આપની ઉપસ્થિતિથી અમારા આનંદમાં વધારો કરશો, તેવી હાર્દિક લાગણી અને અપેક્ષા.\n\nલગ્નની આમંત્રણ પત્રિકા સાથે મોકલી રહ્યા છીએ. તેને રૂબરૂ મળ્યા તુલ્ય સ્વીકારી પ્રસંગે પધારશો.\n\n🙏 નિમંત્રક 🙏\n\nશ્રી ગણેશભાઈ મોહનભાઈ વિરાણી\nશ્રી ચેતનભાઈ ગણેશભાઈ વિરાણી\nશ્રી મુકેશભાઈ ગણેશભાઈ વિરાણી",
+  "invites": [
+    {
+      "id": "w1",
+      "kind": "wedding",
+      "label": "વિરાણી_પરિવાર_સર્વો",
+      "path": "C:/Users/mit.virani/Desktop/Mit-Project/Demo/Wedding_invite/pdf/વિરાણી_પરિવાર_સર્વો_.pdf",
+      "compressed": "C:/Users/mit.virani/Desktop/Mit-Project/Demo/Wedding_invite/pdfs/compressed/વિરાણી_પરિવાર_સર્વો_.pdf",
+      "box": [
+        132,
+        245,
+        393,
+        263
+      ],
+      "name_page": 4,
+      "name_align": "center",
+      "name_size": 12.5,
+      "send_caption": true
+    },
+    {
+      "id": "w2",
+      "kind": "wedding",
+      "label": "વિરાણી પરિવાર જાન પ્રસ્થાન સર્વો",
+      "path": "C:/Users/mit.virani/Desktop/Mit-Project/Demo/Wedding_invite/pdf/વિરાણી પરિવાર જાન પ્રસ્થાન સર્વો.pdf",
+      "compressed": null,
+      "box": null,
+      "name_page": 1,
+      "name_align": "center",
+      "name_size": 8,
+      "include_name": false,
+      "send_caption": false,
+      "filename_suffix": "જાન પ્રસ્થાન"
+    },
+    {
+      "id": "w3",
+      "kind": "wedding",
+      "label": "વિરાણી પરિવાર જાન પ્રસ્થાન સજોડે",
+      "path": "C:/Users/mit.virani/Desktop/Mit-Project/Demo/Wedding_invite/pdfs/વ_ર_ણ_ પર_વ_ર જ_ન પ_રસ_થ_ન સજ_ડ.pdf",
+      "compressed": null,
+      "box": null,
+      "include_name": false,
+      "send_caption": false,
+      "filename_suffix": "જાન પ્રસ્થાન"
+    },
+    {
+      "id": "w4",
+      "kind": "wedding",
+      "label": "વિરાણી પરિવાર સજોડે",
+      "path": "C:/Users/mit.virani/Desktop/Mit-Project/Demo/Wedding_invite/pdfs/વ_ર_ણ_ પર_વ_ર સજ_ડ.pdf",
+      "compressed": null,
+      "box": [
+        132,
+        245,
+        393,
+        263
+      ],
+      "name_page": 4,
+      "name_align": "center",
+      "name_size": 12.5,
+      "include_name": true,
+      "send_caption": true
+    }
+  ],
+  "type_log": {
+    "path": "C:/Users/mit.virani/Desktop/Mit-Project/Demo/Wedding_invite/out/Sent invites by type.xlsx",
+    "tabs": {
+      "Virani Family Sarvo (8 pages)": "Sarvo",
+      "Virani Family Jan Prasthan Sarvo (1 page)": "Jan Prasthan Sarvo"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+# WhatsApp login sessions — anyone with these files can use the linked WhatsApp account
+wa/auth/
+wa/node_modules/
+
+# Generated invites and guest data (names + phone numbers)
+out/
+sent_log.csv
+sent_log_unsaved.csv
+sent_log.backup-*.csv
+type_log_pending.json
+pending_marks.csv
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets (Google Sheet link + key, filled-in Apps Script)
+private/
+
+# Invite PDFs uploaded in Settings (and their compressed copies)
